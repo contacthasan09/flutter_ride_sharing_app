@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "611511570531",
+    "project_id": "ride-sharing-d1e93",
+    "storage_bucket": "ride-sharing-d1e93.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:611511570531:android:3f430d48e127b13283a856",
+        "android_client_info": {
+          "package_name": "com.example.ride_sharings"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBeFnzdPvTsjQZClDqJsmQSJy6Tgmnctyg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
